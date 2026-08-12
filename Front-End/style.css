@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Montaga&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=WindSong:wght@500&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montaga", serif;
+    background-color: #833535;
+    color: #222;
+}
+
+
+header {
+    font-family: "WindSong", cursive;
+    background-color: #571d1d;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+}
+
+
+.formulario,
+.lista {
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #571d1d;
+    margin-bottom: 20px;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #9b3131;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background-color: #571d1d;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: "Montaga", serif;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #3d1414;
+}
+
+
+#mensagem {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.fornecedor {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 15px;
+    background-color: #fafafa;
+}
+
+.fornecedor h3 {
+    color: #1d3557;
+    margin-bottom: 12px;
+}
+
+.fornecedor p {
+    margin: 7px 0;
+}
+
+.acoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-editar,
+.btn-excluir {
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-editar {
+    background-color: #9d4545;
+    color: white;
+}
+
+.btn-excluir {
+    background-color: #dc0e1f;
+    color: white;
+}
+
+.btn-editar:hover {
+    background-color: #7e3535;
+}
+
+.btn-excluir:hover {
+    background-color: #c92f3b;
+}
+
+.ativo {
+    color: green;
+    font-weight: bold;
+}
+
+.inativo {
+    color: red;
+    font-weight: bold;
+}
+
+
+.vazio {
+    text-align: center;
+    color: #777;
+    padding: 30px;
+}

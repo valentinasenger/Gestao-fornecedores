@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Fornecedores</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Cadastro de Fornecedores</h1>
+    </header>
+    <main>
+
+        <section class="formulario">
+            <h2>Novo Fornecedor</h2>
+            <form id="formFornecedor">
+                <div class="campo">
+                    <label for="razaoSocial">Razão Social</label>
+                    <input
+                        type="text"
+                        id="razaoSocial"
+                        placeholder="Digite a razão social"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="segmento">Segmento de Atuação</label>
+                    <select id="segmento" required>
+                        <option value="">Selecione</option>
+                        <option value="TI">TI</option>
+                        <option value="Limpeza">Limpeza</option>
+                        <option value="Alimentação">Alimentação</option>
+                        <option value="Logística">Logística</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="prazo">Prazo de Entrega (dias)</label>
+
+                    <input
+                        type="number"
+                        id="prazo"
+                        min="0"
+                        placeholder="Ex: 1"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="ativo">Fornecedor Ativo?</label>
+
+                    <select id="ativo" required>
+                        <option value="">Selecione</option>
+                        <option value="Sim">Sim</option>
+                        <option value="Não">Não</option>
+                    </select>
+                </div>
+
+                <button type="submit">
+                    Cadastrar Fornecedor
+                </button>
+
+            </form>
+
+            <p id="mensagem"></p>
+        </section>
+
+
+        <section class="lista">
+            <h2>Fornecedores Cadastrados</h2>
+            <div id="listaFornecedores">
+                <p class="vazio">
+                    Nenhum fornecedor cadastrado.
+                </p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
