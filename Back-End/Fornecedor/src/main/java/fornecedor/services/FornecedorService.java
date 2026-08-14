@@ -1,7 +1,6 @@
 package fornecedor.services;
 
 import java.util.List;
-
 import org.springframework.stereotype.Service;
 
 import fornecedor.entities.FornecedorEntity;
@@ -23,13 +22,13 @@ public class FornecedorService {
         }
 
         if (fornecedor.getPrazoEntrega() < 0) {
-            throw new RuntimeException("Prazo de entrega não pode ser negativo.");
+            throw new RuntimeException("Prazo não pode ser negativo.");
         }
 
         if (fornecedor.getSegmento().equalsIgnoreCase("Alimentação")
                 && fornecedor.getPrazoEntrega() > 2) {
             throw new RuntimeException(
-                    "Fornecedores de Alimentação devem ter prazo máximo de 2 dias.");
+                "Alimentação deve ter prazo máximo de 2 dias.");
         }
 
         return repository.save(fornecedor);
