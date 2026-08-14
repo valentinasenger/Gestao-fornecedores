@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montaga&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=WindSong:wght@500&display=swap');
 * {
     margin: 0;
@@ -7,7 +7,7 @@
 }
 
 body {
-    font-family: "Montaga", serif;
+    font-family: "Raleway", sans-serif;
     background-color: #3e3583;
     color: #222;
 }
@@ -87,7 +87,7 @@ button {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    font-family: "Montaga", serif;
+    font-family: "Raleway", sans-serif;
     transition: 0.2s;
 }
 
