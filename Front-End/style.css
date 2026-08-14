@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=WindSong:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Stoke:wght@300;400&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +14,7 @@ body {
 
 
 header {
-    font-family: "WindSong", cursive;
+    font-family: "Stoke", serif;
     background-color: #1e1d57;
     color: white;
     text-align: center;
