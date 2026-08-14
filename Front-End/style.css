@@ -8,14 +8,14 @@
 
 body {
     font-family: "Montaga", serif;
-    background-color: #833535;
+    background-color: #3e3583;
     color: #222;
 }
 
 
 header {
     font-family: "WindSong", cursive;
-    background-color: #571d1d;
+    background-color: #1e1d57;
     color: white;
     text-align: center;
     padding: 30px 20px;
@@ -51,7 +51,7 @@ main {
 }
 
 h2 {
-    color: #571d1d;
+    color: #1e1d57;
     margin-bottom: 20px;
 }
 
@@ -69,7 +69,7 @@ h2 {
 .campo select {
     width: 100%;
     padding: 12px;
-    border: 1px solid #9b3131;
+    border: 1px solid #313a9b;
     border-radius: 7px;
     font-size: 15px;
     outline: none;
@@ -82,7 +82,7 @@ button {
     padding: 13px;
     border: none;
     border-radius: 7px;
-    background-color: #571d1d;
+    background-color: #211d57;
     color: white;
     font-size: 16px;
     font-weight: bold;
@@ -92,7 +92,7 @@ button {
 }
 
 button:hover {
-    background-color: #3d1414;
+    background-color: #14173d;
 }
 
 
@@ -111,7 +111,7 @@ button:hover {
 }
 
 .fornecedor h3 {
-    color: #1d3557;
+    color: #1d2157;
     margin-bottom: 12px;
 }
 
@@ -135,7 +135,7 @@ button:hover {
 }
 
 .btn-editar {
-    background-color: #9d4545;
+    background-color: #4b9d45;
     color: white;
 }
 
@@ -145,7 +145,7 @@ button:hover {
 }
 
 .btn-editar:hover {
-    background-color: #7e3535;
+    background-color: #3b7e35;
 }
 
 .btn-excluir:hover {
